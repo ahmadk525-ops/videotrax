@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — AI Training Video Tracker",
+  "description": "Classroom-scoped YouTube training tracker with 3x credit verification, Supervisor approval queue, Google Sheets per-user logging, and 160-hour progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
